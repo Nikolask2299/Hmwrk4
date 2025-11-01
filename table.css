@@ -1,0 +1,33 @@
+
+
+
+
+table, th, td {
+    border: 2px solid black;
+    border-collapse: collapse;
+}
+
+th {
+    text-align: left;
+    background-color:gray;
+}
+
+td {
+    text-align: left;
+}
+
+td, th {
+    padding: 10px;
+}
+
+tr:nth-child(even){
+    background-color: aqua;
+}
+
+tr:nth-child(odd){
+    background-color:aquamarine;
+}
+
+tr:hover{
+    background-color:brown;
+}
